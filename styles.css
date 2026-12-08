@@ -10,7 +10,7 @@ html, body {
 }
 
 body {
-  background: #FFFFFF;
+  background: #aec7dc;
   color: #29271f;
   font-family: Arial, Helvetica, sans-serif;
   overflow-x: hidden;
@@ -42,7 +42,7 @@ body {
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 8px;
-  background: #FFFFFF;
+  background: #aec7dc;
   isolation: isolate;
 }
 
