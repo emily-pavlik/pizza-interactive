@@ -1,46 +1,25 @@
+
 * {
   box-sizing: border-box;
 }
 
-body {
+html, body {
   margin: 0;
+  padding: 0;
+  min-height: 0;
+}
+
+body {
   background: #FFFFFF;
   color: #29271f;
   font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
 }
 
 .page {
   width: min(100% - 36px, 1000px);
   margin: 0 auto;
-  padding: 60px 0 40px;
-}
-
-.intro {
-  max-width: 700px;
-  margin: 0 auto 38px;
-  text-align: center;
-}
-
-.eyebrow {
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 3px;
-}
-
-h1 {
-  margin: 20px 0 24px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(24px, 3.5vw, 38px);
-  line-height: 1.1;
-  white-space: nowrap;
-}
-
-.description {
-  font-family: "Avenir Next", Avenir, sans-serif;
-  max-width: 570px;
-  margin: 0 auto 30px;
-  color: #6a665c;
-  line-height: 1.7;
+  padding: 20px 0 10px;
 }
 
 .comparison {
@@ -81,7 +60,6 @@ h1 {
   width: 100%;
   clip-path: inset(0 50% 0 0);
   overflow: hidden;
-  border-right: 0;
 }
 
 .image-overlay .comparison-image {
@@ -131,24 +109,15 @@ h1 {
 }
 
 .instruction {
-  margin-top: 15px;
+  margin: 15px 0 0;
   color: #6a665c;
   font-size: 13px;
   text-align: center;
 }
 
-footer {
-  margin-top: 38px;
-  color: #6a665c;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 15px;
-  font-style: italic;
-  text-align: center;
-}
-
 @media (max-width: 600px) {
   .page {
-    padding-top: 35px;
+    padding-top: 20px;
   }
 
   .comparison-container {
@@ -159,157 +128,4 @@ footer {
     font-size: 10px;
     letter-spacing: 1px;
   }
-.difference-grid {
-  display: flex;
-  flex-direction: column;
-  gap: 35px;
-}
-
-.difference-grid h3 {
-  margin: 0 0 10px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 21px;
-  font-weight: 500;
-}
-
-.difference-grid p {
-  margin: 0;
-  color: var(--muted);
-  line-height: 1.7;
-}
-
-@media (max-width: 600px) {
-  .difference-grid {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-}
-
-.sources {
-  max-width: 900px;
-  margin: 70px auto 40px;
-  padding-top: 30px;
-  border-top: 1px solid var(--line);
-  text-align: left;
-}
-
-.sources h3 {
-  margin: 0 0 20px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 24px;
-  font-weight: 500;
-}
-
-.sources p {
-  margin: 12px 0 8px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.sources ul {
-  margin: 0 0 20px;
-  padding-left: 20px;
-}
-
-.sources li {
-  margin-bottom: 6px;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.footer-tagline {
-  text-align: center;
-  margin-top: 30px;
-}
-
-.sources a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.sources a:hover {
-  opacity: 0.7;
-}
-
-html {
-  margin: 0;
-  padding: 0;
-  height: auto;
-}
-
-html, body {
-  min-height: 0;
-}
-
-body {
-  margin: 0;
-  padding: 0;
-}
-
-.page {
-  padding-top: 25px;
-  padding-bottom: 15px;
-}
-
-.intro {
-  margin-bottom: 20px;
-}
-
-.description {
-  margin-bottom: 15px;
-}
-
-.sources {
-  margin-top: 30px;
-  margin-bottom: 20px;
-}
-
-/* Remove unnecessary page height and spacing */
-
-html, body {
-  height: auto !important;
-  min-height: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-
-body {
-  overflow-x: hidden;
-}
-
-.page {
-  height: auto !important;
-  min-height: 0 !important;
-  padding-top: 20px;
-  padding-bottom: 10px;
-}
-
-.comparison {
-  height: auto !important;
-  min-height: 0 !important;
-  margin-bottom: 0;
-}
-
-.comparison-container {
-  height: auto;
-}
-/* Reduce space between pizza and descriptions */
-
-.comparison {
-  margin-bottom: 0;
-  padding-bottom: 0;
-  height: auto;
-  min-height: 0;
-}
-
-.instruction {
-  margin-bottom: 0;
-}
-
-.comparison-description {
-  margin-top: 15px !important;
-  padding-top: 15px !important;
 }
