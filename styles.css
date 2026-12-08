@@ -296,3 +296,32 @@ body {
   margin-bottom: 20px;
 }
 
+/* Remove unnecessary page height and spacing */
+
+html, body {
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.page {
+  height: auto !important;
+  min-height: 0 !important;
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+
+.comparison {
+  height: auto !important;
+  min-height: 0 !important;
+  margin-bottom: 0;
+}
+
+.comparison-container {
+  height: auto;
+}
