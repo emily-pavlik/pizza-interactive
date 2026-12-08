@@ -165,9 +165,12 @@ footer {
   font-family: "Avenir Next", Avenir, sans-serif;
   color: #6a665c;
   max-width: 900px;
-  margin: 45px auto 0;
-  padding-top: 35px;
+  margin: 15px auto 0;
+  padding-top: 15px;
   border-top: 1px solid var(--line);
+  height: auto;
+  min-height: 0;
+}
 }
 
 .comparison-description h2 {
@@ -324,4 +327,21 @@ body {
 
 .comparison-container {
   height: auto;
+}
+/* Reduce space between pizza and descriptions */
+
+.comparison {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  height: auto;
+  min-height: 0;
+}
+
+.instruction {
+  margin-bottom: 0;
+}
+
+.comparison-description {
+  margin-top: 15px !important;
+  padding-top: 15px !important;
 }
