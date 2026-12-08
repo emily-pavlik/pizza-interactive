@@ -159,34 +159,6 @@ footer {
     font-size: 10px;
     letter-spacing: 1px;
   }
-}
-
-.comparison-description {
-  font-family: "Avenir Next", Avenir, sans-serif;
-  color: #6a665c;
-  max-width: 900px;
-  margin: 15px auto 0;
-  padding-top: 15px;
-  border-top: 1px solid var(--line);
-  height: auto;
-  min-height: 0;
-}
-}
-
-.comparison-description h2 {
-  margin: 0 0 15px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 32px;
-  font-weight: 500;
-}
-
-.comparison-description > p {
-  max-width: 750px;
-  margin: 0 0 30px;
-  color: var(--muted);
-  line-height: 1.7;
-}
-
 .difference-grid {
   display: flex;
   flex-direction: column;
@@ -288,10 +260,6 @@ body {
 
 .description {
   margin-bottom: 15px;
-}
-
-.comparison-description {
-  margin-top: 25px;
 }
 
 .sources {
